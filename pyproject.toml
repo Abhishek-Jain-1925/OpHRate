@@ -1,0 +1,7 @@
+[project]
+name = "my-first-mcp-project"
+version = "0.1.0"
+description = "This is my first mcp project which demonstrate employee management using mcp, I've created a MCP inspector here to interact with tools and resources"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
